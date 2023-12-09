@@ -1,7 +1,7 @@
 ***
-_Thank you for taking interest in this project !_
+Thank you for taking interest in this project !
 
-_[Code Documentation](https://lygaen.github.io/mineserver/)_<br/>
-_[Github Project](https://github.com/Lygaen/mineserver)_
+[Code Documentation](https://lygaen.github.io/mineserver/)<br/>
+[Github Project](https://github.com/Lygaen/mineserver)
 
-_Licensed under [Apache 2.0](https://choosealicense.com/licenses/apache-2.0/)_
+Licensed under [Apache 2.0](https://choosealicense.com/licenses/apache-2.0/)
